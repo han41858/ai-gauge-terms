@@ -1,6 +1,6 @@
 # AI Gauge Privacy Policy / 개인정보 처리방침
 
-- Last updated / 최종 수정일: 2026-10-27
+- Last updated / 최종 수정일: 2026-12-11
 - Product / 적용 대상: AI Gauge Chrome extension
 - Developer contact / 개발자 문의처: **han41858@gmail.com**
 
@@ -8,7 +8,7 @@
 
 ### 1. Purpose
 
-AI Gauge is a Chrome extension that retrieves and displays available usage information, usage limits, and reset times for ChatGPT, Claude, Gemini, and Grok services enabled by the user. Where available, it also displays plan names and usage-reset ticket information.
+AI Gauge is a Chrome extension that retrieves and displays available usage information, usage limits, and reset times for ChatGPT, Claude, Gemini, Grok, and Antigravity services enabled by the user. Where available, it also displays plan names and usage-reset ticket information.
 
 ### 2. Information processed
 
@@ -16,7 +16,9 @@ To provide its features, AI Gauge may process usage percentages, limit types and
 
 For Grok, AI Gauge transiently processes the budget and used amounts for weekly included usage to calculate a usage percentage. These monetary amounts themselves are not saved in extension storage. If valid weekly included usage is unavailable, it queries the remaining request count, total request limit, and limit period for Auto and Fast modes. AI Gauge does not retrieve reset tickets for Grok.
 
-The extension retrieves this information using the user's existing signed-in browser session for sites the user has permitted. While a service is enabled and site access is permitted, AI Gauge may refresh its data in the background using the existing signed-in session even when no tab for that service is open. These read-only requests retrieve usage, plan, and ticket information, along with authentication, organization, or policy information needed for those queries, from the relevant service. Users can enable individual services and revoke site access.
+The extension retrieves this information using the user's existing signed-in browser session for sites the user has permitted. For ChatGPT, Claude, Gemini, and Grok, AI Gauge may refresh data in the background using the existing signed-in session even when no service tab is open, while that service is enabled and site access is permitted. These read-only requests retrieve usage, plan, and ticket information, along with authentication, organization, or policy information needed for those queries, from the relevant service. Users can enable individual services and revoke site access.
+
+For Antigravity, AI Gauge processes only the model groups, quota periods, usage percentages, and reset times from usage responses received by the web app in an authorized tab. The extension does not send its own Antigravity usage requests or read authentication headers or cookies.
 
 ### 3. Authentication and content
 
@@ -46,8 +48,8 @@ Removing the extension through Chrome removes its extension-local data according
 
 - `storage`: save preferences and recent usage state
 - `alarms`: check retry deadlines for failed queries and support display recovery
-- `scripting`: collect and display information on explicitly permitted AI service pages
-- Optional site permissions: retrieve and display information on ChatGPT (`https://chatgpt.com/*`), Claude (`https://claude.ai/*`), Gemini (`https://gemini.google.com/*`), and Grok (`https://grok.com/*`) sites selected and approved by the user
+- `scripting`: collect usage, read Antigravity usage responses, and display the usage strip on explicitly permitted service pages
+- Optional site permissions: retrieve and display information on ChatGPT (`https://chatgpt.com/*`), Claude (`https://claude.ai/*`), Gemini (`https://gemini.google.com/*`), Grok (`https://grok.com/*`), and Antigravity (`https://antigravity.google.com/*`) sites selected and approved by the user
 
 AI Gauge does not request access to all websites or the `cookies` permission to read browser cookie values directly.
 
@@ -67,7 +69,7 @@ AI Gauge is independent and is not affiliated with, endorsed by, or an official 
 
 ### 1. 목적
 
-AI Gauge는 사용자가 선택한 ChatGPT, Claude, Gemini, Grok 서비스에서 확인 가능한 사용량·사용 제한 및 초기화 시각을 조회하고 Chrome 팝업, 툴바 및 해당 서비스의 입력창 근처에 표시하는 확장 프로그램입니다. 일부 서비스에서 확인할 수 있는 요금제와 초기화 티켓 정보도 보여줍니다.
+AI Gauge는 사용자가 선택한 ChatGPT, Claude, Gemini, Grok, Antigravity 서비스에서 확인 가능한 사용량·사용 제한 및 초기화 시각을 조회하고 Chrome 팝업과 해당 서비스의 입력창 하단에 표시하는 확장 프로그램입니다. 일부 서비스에서 확인할 수 있는 요금제와 초기화 티켓 정보도 보여줍니다.
 
 ### 2. 처리하는 정보
 
@@ -81,7 +83,9 @@ AI Gauge는 확장 기능 제공을 위해 다음 정보를 처리할 수 있습
 
 Grok에서는 주간 포함 사용량의 한도액과 사용액을 일시 처리하여 사용량 비율을 계산합니다. 이 금액 자체는 확장 저장소에 저장하지 않습니다. 유효한 주간 포함 사용량을 확인하지 못한 경우 Auto·Fast 모드의 잔여 요청 수, 전체 요청 한도 및 제한 기간을 조회합니다. Grok의 초기화 티켓은 조회하지 않습니다.
 
-정보는 사용자가 접근 권한을 허용한 서비스의 기존 로그인 세션을 통해 조회됩니다. 사용자가 서비스를 활성화하고 사이트 접근을 허용한 동안에는 해당 서비스 탭이 열려 있지 않아도 기존 로그인 세션으로 백그라운드 자동 조회를 시도할 수 있습니다. 이 과정에서 사용량·요금제·티켓 정보 및 조회에 필요한 인증·조직·정책 정보를 해당 서비스에서 읽기 전용으로 요청합니다. 서비스별로 활성화하거나 접근 권한을 철회할 수 있습니다.
+정보는 사용자가 접근 권한을 허용한 서비스의 기존 로그인 세션을 통해 조회됩니다. ChatGPT, Claude, Gemini, Grok은 서비스가 활성화되어 있고 사이트 접근이 허용된 동안 해당 서비스 탭이 열려 있지 않아도 기존 로그인 세션으로 백그라운드 자동 조회를 시도할 수 있습니다. 이 과정에서 사용량·요금제·티켓 정보 및 조회에 필요한 인증·조직·정책 정보를 해당 서비스에서 읽기 전용으로 요청합니다. 서비스별로 활성화하거나 접근 권한을 철회할 수 있습니다.
+
+Antigravity에서는 접근을 허용한 탭에서 웹앱이 받은 사용량 응답의 모델 그룹, 한도 기간, 사용량 비율 및 초기화 시각만 처리합니다. 확장은 Antigravity 사용량 요청을 별도로 보내거나 인증 헤더·쿠키를 읽지 않습니다.
 
 ### 3. 인증정보 및 콘텐츠
 
@@ -111,8 +115,8 @@ Chrome에서 AI Gauge 확장 프로그램을 제거하면 해당 확장 프로�
 
 - `storage`: 설정·최근 사용량·운영상태 보관
 - `alarms`: 실패한 조회의 재시도 기한 확인 및 표시 복구
-- `scripting`: 사용자가 허용한 서비스 화면에서 사용량 조회와 표시줄 삽입
-- 선택적 사이트 접근 권한: 사용자가 선택하고 승인한 ChatGPT(`https://chatgpt.com/*`), Claude(`https://claude.ai/*`), Gemini(`https://gemini.google.com/*`), Grok(`https://grok.com/*`)에서 정보 조회 및 표시
+- `scripting`: 사용자가 허용한 서비스 화면에서 사용량 조회, Antigravity 사용량 응답 읽기 및 표시줄 삽입
+- 선택적 사이트 접근 권한: 사용자가 선택하고 승인한 ChatGPT(`https://chatgpt.com/*`), Claude(`https://claude.ai/*`), Gemini(`https://gemini.google.com/*`), Grok(`https://grok.com/*`), Antigravity(`https://antigravity.google.com/*`)에서 정보 조회 및 표시
 
 AI Gauge는 모든 웹사이트에 접근하는 권한이나 브라우저 쿠키를 직접 읽는 `cookies` 권한을 요청하지 않습니다.
 
