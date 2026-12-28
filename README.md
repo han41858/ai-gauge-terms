@@ -25,10 +25,11 @@ It runs entirely in your browser with no ads and no separate server. Available i
 - Customizable caution and warning colors for the input-area gauge
 - Reset ticket information for supported services (read-only)
 - Queries through your existing signed-in session, with a local snapshot shared across tabs
+- GitHub Actions monthly usage and the personal GitHub REST API quota in the popup after optional OAuth connection
 
 ### Privacy
 
-AI Gauge does not collect conversations, prompts, or payment information, and contains no ads, third-party analytics, or behavioral tracking. Usage data and settings are kept only in the extension's browser storage and are not sent to any developer server.
+AI Gauge does not collect conversations, prompts, or payment method details, and contains no ads, third-party analytics, or behavioral tracking. Usage data, settings, and optional GitHub REST OAuth credentials stay in the browser extension and are not sent to a developer server. GitHub credentials are used only for direct requests to GitHub.
 
 See the [Privacy Policy](PRIVACY.md) for details.
 
@@ -49,10 +50,11 @@ ChatGPT·Claude·Gemini·Antigravity·Grok의 사용량과 지원되는 서비�
 - 입력창 게이지의 주의·경고 색상 설정
 - 지원되는 서비스의 초기화 티켓 정보 표시 (조회 전용)
 - 기존 로그인 세션을 통한 조회, 로컬 스냅샷 공유
+- GitHub Actions 월간 사용량과 GitHub 연결 시 개인 REST API 한도를 팝업에 표시
 
 ### 개인정보 처리방침
 
-AI Gauge는 대화 내용·프롬프트·결제 정보를 수집하지 않으며, 광고·외부 분석·행동 추적이 없습니다. 사용량 정보와 설정은 브라우저 확장 저장소에만 보관되며 개발자 서버로 전송되지 않습니다.
+AI Gauge는 대화 내용·프롬프트·결제 수단 정보를 수집하지 않으며, 광고·외부 분석·행동 추적이 없습니다. 사용량, 설정, 선택적으로 연결한 GitHub REST OAuth 자격 증명은 브라우저 확장 저장소에만 보관하며 개발자 서버로 전송하지 않습니다. GitHub 자격 증명은 GitHub에 직접 요청할 때만 사용합니다.
 
 자세한 내용은 [개인정보 처리방침](PRIVACY.md)을 확인하세요.
 
